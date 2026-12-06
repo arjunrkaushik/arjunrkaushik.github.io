@@ -16,7 +16,8 @@ summary: "Studies how to make autonomous UAV navigation private and secure."
 
 ##### Links
 
-+ Paper and code: coming soon
++ [arXiv](https://arxiv.org/abs/2404.17225)
++ Code: coming soon
 
 ---
 

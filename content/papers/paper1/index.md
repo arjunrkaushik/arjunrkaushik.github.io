@@ -17,7 +17,8 @@ summary: "A hybrid Euclidean-hyperbolic diffusion model that learns action hiera
 
 ##### Links
 
-+ Paper and code: coming soon
++ [arXiv](https://arxiv.org/abs/2601.01914)
++ Code: coming soon
 
 ---
 

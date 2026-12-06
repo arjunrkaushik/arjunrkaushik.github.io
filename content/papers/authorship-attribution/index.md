@@ -17,6 +17,7 @@ summary: "A framework that processes fused text embeddings through the lens of a
 
 ##### Links
 
++ [arXiv](https://arxiv.org/abs/2411.00411)
 + [Paper (Springer)](https://doi.org/10.1007/978-3-031-78495-8_29)
 
 ---

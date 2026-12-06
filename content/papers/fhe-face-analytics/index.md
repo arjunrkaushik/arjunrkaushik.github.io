@@ -17,6 +17,7 @@ summary: "A synergistic combination module using Fully Homomorphic Encryption th
 
 ##### Links
 
++ [arXiv](https://arxiv.org/abs/2404.16255)
 + [Paper (IEEE Xplore)](https://doi.org/10.1109/FG59268.2024.10581983)
 
 ---

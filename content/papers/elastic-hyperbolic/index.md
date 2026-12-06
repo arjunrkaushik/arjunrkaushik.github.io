@@ -17,7 +17,8 @@ summary: "An efficient solution to adaptive embedding sizes that improves on Mat
 
 ##### Links
 
-+ Paper and code: coming soon
++ [arXiv](https://arxiv.org/abs/2611.11001)
++ Code: coming soon
 
 ---
 
