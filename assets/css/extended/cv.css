@@ -1,0 +1,38 @@
+/* Experience and News pages */
+.post-content .cv-entry {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px 6px;
+    margin: 0 0 18px;
+}
+.post-content .cv-entry h3 {
+    margin: 0 0 4px;
+    font-size: 20px;
+}
+.post-content .cv-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 16px;
+    margin: 0 0 12px;
+    color: var(--secondary);
+}
+.post-content .cv-meta strong {
+    color: var(--primary);
+    font-weight: 500;
+}
+.post-content .cv-entry h4 {
+    margin: 18px 0 8px;
+    font-size: 16px;
+    color: var(--primary);
+}
+.post-content .cv-entry ul {
+    margin-bottom: 12px;
+}
+.post-content .news-date {
+    display: inline-block;
+    min-width: 76px;
+    font-weight: 600;
+    color: var(--primary);
+}
