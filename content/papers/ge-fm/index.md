@@ -17,7 +17,8 @@ summary: "A novel energy-based and manifold-aware flow-matching model that enabl
 
 ##### Links
 
-+ Paper and code: coming soon
++ [Paper (OpenReview)](https://openreview.net/forum?id=Wb9wwUF7aV)
++ Code: coming soon
 
 ---
 

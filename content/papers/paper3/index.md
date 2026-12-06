@@ -17,7 +17,8 @@ summary: "A novel framework to mitigate catastrophic forgetting through positive
 
 ##### Links
 
-+ Paper and code: coming soon
++ [arXiv](https://arxiv.org/abs/2601.01963)
++ Code: coming soon
 
 ---
 

@@ -16,7 +16,8 @@ summary: "Extends an encrypted face-recognition template with Matryoshka Represe
 
 ##### Links
 
-+ Paper and code: coming soon
++ [arXiv](https://arxiv.org/abs/2505.12688)
++ Code: coming soon
 
 ---
 

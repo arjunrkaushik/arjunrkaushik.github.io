@@ -16,7 +16,8 @@ summary: "A Fully Homomorphic Encryption driven framework that allows efficient 
 
 ##### Links
 
-+ Paper and code: coming soon
++ [arXiv](https://arxiv.org/abs/2411.00403)
++ Code: coming soon
 
 ---
 

@@ -17,7 +17,8 @@ summary: "Introduces hierarchical parent-child concept relationships in hyperbol
 
 ##### Links
 
-+ Paper and code: coming soon
++ [arXiv](https://arxiv.org/abs/2601.01892)
++ Code: coming soon
 
 ---
 

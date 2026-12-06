@@ -16,7 +16,8 @@ summary: "A disease classifier that runs on encrypted data using Fully Homomorph
 
 ##### Links
 
-+ Paper and code: coming soon
++ [arXiv](https://arxiv.org/abs/2405.02790)
++ Code: coming soon
 
 ---
 
