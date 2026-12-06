@@ -3,6 +3,7 @@ title: "Privacy-enhanced Graph Edge Convolutional Networks"
 weight: 19
 tags: ["Privacy", "Homomorphic Encryption", "Graph Neural Networks"]
 author: ["T. P. Agrawal", "B. Yalavarthi", "<strong>Arjun Ramesh Kaushik</strong>", "T. Sharma", "C. Jutla", "Nalini Ratha"]
+year: 2024
 venue: "WNYISPW 2024"
 summary: "Brings privacy protection to graph edge convolutional networks."
 ---

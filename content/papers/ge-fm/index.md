@@ -3,6 +3,7 @@ title: "GE-FM: Geometry-aware Energy-based Flow Matching for Non-Euclidean Manif
 weight: 4
 tags: ["Flow Matching", "Generative Models", "Non-Euclidean Geometry"]
 author: ["<strong>Arjun Ramesh Kaushik</strong>*", "A. Roy*", "Vishnu Suresh Lokhande", "Nalini Ratha", "Venu Govindaraju"]
+year: 2026
 venue: "TMLR 2026"
 venueURL: "https://jmlr.org/tmlr/"
 summary: "A novel energy-based and manifold-aware flow-matching model that enables one-step generation on non-Euclidean manifolds."

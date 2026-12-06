@@ -3,6 +3,7 @@ title: "Confidential and Protected Disease Classifier using Fully Homomorphic En
 weight: 18
 tags: ["Privacy", "Homomorphic Encryption", "Medical AI"]
 author: ["A. Malik", "Nalini Ratha", "B. Yalavarthi", "T. Sharma", "<strong>Arjun Ramesh Kaushik</strong>", "C. Jutla"]
+year: 2024
 venue: "IEEE CAI 2024"
 summary: "A disease classifier that runs on encrypted data using Fully Homomorphic Encryption."
 ---

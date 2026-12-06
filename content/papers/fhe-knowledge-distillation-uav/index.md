@@ -3,6 +3,7 @@ title: "Towards Building Secure UAV Navigation with FHE-Aware Knowledge Distilla
 weight: 16
 tags: ["Privacy", "Homomorphic Encryption", "Knowledge Distillation", "Autonomous Navigation"]
 author: ["<strong>Arjun Ramesh Kaushik</strong>", "C. Jutla", "Nalini Ratha"]
+year: 2025
 venue: "IEEE CAI 2025"
 summary: "A Fully Homomorphic Encryption driven framework that allows efficient and secure UAV navigation."
 ---
