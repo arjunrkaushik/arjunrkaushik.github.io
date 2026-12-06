@@ -20,8 +20,20 @@ summary: "Brings privacy protection to graph edge convolutional networks."
 
 ---
 
-##### Overview
+##### Problem
 
-Brings privacy protection to graph edge convolutional networks.
+Graph neural networks are often trained and run on sensitive relational data, which raises privacy concerns.
+
+##### Method
+
++ Proposes **privacy-enhanced graph edge convolutional networks**.
+
+##### Results
+
++ See the WNYISPW 2024 proceedings for details.
+
+##### Takeaway
+
+Privacy protection can be built into graph learning.
 
 ---

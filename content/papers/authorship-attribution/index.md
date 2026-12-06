@@ -22,8 +22,22 @@ summary: "A framework that processes fused text embeddings through the lens of a
 
 ---
 
-##### Overview
+##### Problem
 
-A framework that processes fused text embeddings through the lens of an image to tell AI-generated text from human-authored text.
+Telling **AI-generated text** apart from human writing is important for limiting phishing, disinformation and academic dishonesty.
+
+##### Method
+
++ **Embedding fusion**: embeddings from pretrained language models are concatenated, reshaped into a **2D image**, and classified with a **CNN**.
++ Combining **masked** and **encoder-decoder** language models works best. Adding autoregressive model embeddings can hurt.
+
+##### Results
+
++ **Over 96% accuracy** and **MCC above 0.93** on a balanced dataset of text from five well-known LLM families.
++ Best configurations reach 99.95% accuracy on the Human vs. LLM text corpus and 99.45% on the SQuAD subset of the Deepfake text detection dataset.
+
+##### Takeaway
+
+Looking at fused text embeddings through the lens of an image is a simple and strong detector of machine-written text.
 
 ---

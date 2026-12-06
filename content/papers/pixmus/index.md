@@ -20,8 +20,20 @@ summary: "A video- and text-conditioned latent diffusion model that generates ba
 
 ---
 
-##### Overview
+##### Problem
 
-A video- and text-conditioned latent diffusion model that generates background music, beating the state of the art by 27% in CLAP score.
+Background music for a video should fit both what is on screen and the style the creator asks for in text.
+
+##### Method
+
++ **PixMus** is a **latent diffusion** model that generates background music **conditioned on both the video and text**.
+
+##### Results
+
++ Beats the state of the art by **27% in CLAP score**.
+
+##### Takeaway
+
+Conditioning on both visual and textual signals produces music that fits the video better.
 
 ---

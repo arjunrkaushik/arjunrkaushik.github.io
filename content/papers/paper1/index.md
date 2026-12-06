@@ -22,6 +22,27 @@ summary: "A hybrid Euclidean-hyperbolic diffusion model that learns action hiera
 
 ---
 
+##### Problem
+
+Temporal action segmentation assigns an action label to every frame of a video. Human actions unfold at **multiple levels of abstraction**, but current methods, including iterative refinement approaches, treat actions as a flat set in Euclidean space.
+
+##### Method
+
++ **HybridTAS** adds a **hybrid of Euclidean and hyperbolic geometry** to the denoising process of a diffusion model.
++ Hyperbolic space captures the tree-like hierarchy of actions.
++ Denoising runs **coarse-to-fine**: high diffusion timesteps are guided by abstract, high-level action categories, and low timesteps refine fine-grained action classes.
+
+##### Results
+
++ State-of-the-art results on **GTEA, 50Salads and Breakfast**.
++ About **3% better** performance with **5x faster inference**.
+
+##### Takeaway
+
+Matching the diffusion schedule to the action hierarchy, from coarse to fine, makes segmentation both more accurate and faster.
+
+---
+
 ##### Abstract
 
 Temporal action segmentation is a critical task in video understanding, where the goal is to assign action labels to each frame in a video. While recent advances leverage iterative refinement-based strategies, they fail to explicitly utilize the hierarchical nature of human actions. In this work, we propose HybridTAS - a novel framework that incorporates a hybrid of Euclidean and hyperbolic geometries into the denoising process of diffusion models to exploit the hierarchical structure of actions. Hyperbolic geometry naturally provides tree-like relationships between embeddings, enabling us to guide the action label denoising process in a coarse-to-fine manner: higher diffusion timesteps are influenced by abstract, high-level action categories (root nodes), while lower timesteps are refined using fine-grained action classes (leaf nodes). Extensive experiments on three benchmark datasets, GTEA, 50Salads, and Breakfast, demonstrate that our method achieves state-of-the-art performance, validating the effectiveness of hyperbolic-guided denoising for the temporal action segmentation task.

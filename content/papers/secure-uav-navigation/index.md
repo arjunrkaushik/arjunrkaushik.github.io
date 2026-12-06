@@ -21,8 +21,21 @@ summary: "Studies how to make autonomous UAV navigation private and secure."
 
 ---
 
-##### Overview
+##### Problem
 
-Studies how to make autonomous UAV navigation private and secure.
+Autonomous UAVs rely on wireless links and deep learning, which exposes them to **eavesdropping, man-in-the-middle attacks, membership inference and data reconstruction**.
+
+##### Method
+
++ Combines **reinforcement learning** with **Fully Homomorphic Encryption**, so the UAV can run inference on **encrypted camera video** without decrypting it.
++ Adapts convolutional and fully connected networks, activation functions, and the OpenAI Gym library to work in the encrypted domain.
+
+##### Results
+
++ Preserves security and privacy with **negligible loss in navigation performance**.
+
+##### Takeaway
+
+Fully encrypted inference is feasible for autonomous navigation.
 
 ---

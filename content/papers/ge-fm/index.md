@@ -22,9 +22,23 @@ summary: "A novel energy-based and manifold-aware flow-matching model that enabl
 
 ---
 
-##### Overview
+##### Problem
 
-A novel energy-based and manifold-aware flow-matching model that enables one-step generation on non-Euclidean manifolds.
+Many kinds of data live on **non-Euclidean manifolds**, and generative models for them usually need many integration steps to produce a sample.
+
+##### Method
+
++ **GE-FM** is a **geometry-aware, energy-based flow-matching** model built for non-Euclidean manifolds.
++ It respects the geometry of the data manifold while learning the generative flow.
+
+##### Results
+
++ Enables **one-step generation** on non-Euclidean manifolds.
++ See the paper on OpenReview for the full experimental results.
+
+##### Takeaway
+
+Building the manifold's geometry and an energy-based view into flow matching makes fast, one-step generation possible beyond Euclidean space.
 
 ---
 

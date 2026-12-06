@@ -20,8 +20,20 @@ Under review at an A\* conference.
 
 ---
 
-##### Overview
+##### Problem
 
-Introduces a training strategy to mitigate attention bias across reference images in multimodal Diffusion Transformers.
+When multimodal Diffusion Transformers transfer style from **several reference images**, attention can take **shortcuts** and become biased toward particular references.
+
+##### Method
+
++ **StyleJAM** introduces a **training strategy** that breaks these reference attention shortcuts and mitigates attention bias across reference images.
+
+##### Results
+
++ This paper is under review. Results will be added after the review process.
+
+##### Takeaway
+
+Fixing how attention is spread across references is key to faithful multi-reference style transfer.
 
 ---
