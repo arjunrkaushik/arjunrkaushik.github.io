@@ -12,27 +12,24 @@ taxonomies:
 
 menu:
     main:
-        - name: Latest News
-          url: books/
-          weight: 5 
         - name: Papers
           url: papers/
+          weight: 1
+        - name: Experience
+          url: experience/
           weight: 2
-        - name: Courses
-          url: courses/
+        - name: Latest News
+          url: news/
           weight: 3
-        # - name: Data
-        #   url: data/
-        #   weight: 4 
-        # - name: Blog
-        #   url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-        #   weight: 6
+        - name: CV
+          url: cv.pdf
+          weight: 4
 
 params:
-    description: "This website hosts Arjun's research papers, books, course materials, data, curriculum vitae, and contact information."
+    description: "Arjun Ramesh Kaushik, Ph.D. student in Computer Science at the University at Buffalo. Research on hyperbolic geometry, continual learning, and multimodal generation and understanding."
     author: Arjun Ramesh Kaushik
     # googleAnalyticsID: "G-XXXXX"
-    DateFormat: "November 2025"
+    DateFormat: "January 2006"
     defaultTheme: dark
     hideFooter: false
     disableThemeToggle: false
@@ -44,7 +41,7 @@ params:
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: ["books","courses","papers","data"]
+    MainSections: ["papers"]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -55,25 +52,17 @@ params:
     profileMode:
           enabled: true
           title: Arjun Ramesh Kaushik
-          subtitle: "I am a second-year Ph.D. student in Computer Science at the State University of New York at Buffalo, jointly advised by Dr. Nalini Ratha and Dr. Venu Govindaraju. My current research interests include hyperbolic geometry, diffusion models, and video understanding."
+          subtitle: "I am a third-year Ph.D. student in Computer Science at the University at Buffalo (SUNY), jointly advised by Dr. Nalini Ratha and Dr. Venu Govindaraju. My research spans multimodal generation and understanding, hyperbolic geometry, and continual learning. I enjoy building foundation models, making them efficient, and using the geometry of real-world data to improve model architectures and optimization. I am currently a Research Intern at Honda Research Institute, and was previously a Research Scientist Intern at Adobe."
           imageUrl: "Arjun_Ramesh_Kaushik_edited.png"
           imageWidth: 180
           imageHeight: 180
           buttons:
             - name: Papers
               url: papers/
-            # - name: Data
-            #   url: data/
+            - name: Experience
+              url: experience/
             - name: Latest News
-              url: books/
-            - name: Courses
-              url: courses/
-            # - name: Tags
-            #   url: tags/
-            # - name: Archive
-            #   url: archive/
-            # - name: Blog
-            #   url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
+              url: news/
 
     socialIcons:
         - name: CV
@@ -84,8 +73,6 @@ params:
         #   url: https://www.zoom.us/my/igelfeld
         - name: Location
           url: location/
-        - name: Office Hours
-          url: officehours/
         - name: Google Scholar
           url: https://scholar.google.com/citations?user=F4gJbXAAAAAJ&hl=en
         - name: LinkedIn
