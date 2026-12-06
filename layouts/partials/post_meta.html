@@ -18,12 +18,6 @@
 {{- end }}
 {{- end }}
 
-{{- with .Params.venue -}}
-{{- $v := printf "<em>%s</em>" . }}
-{{- with $.Params.venueURL }}{{ $v = printf "<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\"><em>%s</em></a>" . $.Params.venue }}{{ end }}
-{{- $scratch.Add "meta" (slice $v) }}
-{{- end }}
-
 {{- with ($scratch.Get "meta") }}
 {{- delimit . "&nbsp;&middot;&nbsp;" | safeHTML -}}
 {{- end -}}
