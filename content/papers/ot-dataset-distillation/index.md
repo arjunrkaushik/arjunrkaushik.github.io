@@ -3,6 +3,7 @@ title: "Matching Target Distributions with Optimal Transport for Efficient Synth
 weight: 10
 tags: ["Dataset Distillation", "Optimal Transport", "Diffusion Models", "Efficient ML"]
 author: ["<strong>Arjun Ramesh Kaushik</strong>", "Vishnu Suresh Lokhande", "Nalini Ratha", "Venu Govindaraju"]
+year: 2026
 venue: "Under review"
 summary: "A training-free, few-step (10-step) diffusion pipeline for dataset distillation using optimal transport."
 ---

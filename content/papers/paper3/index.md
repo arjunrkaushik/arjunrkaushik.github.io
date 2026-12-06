@@ -3,6 +3,7 @@ title: "Forget Less by Learning Together through Concept Consolidation"
 weight: 3
 tags: ["Continual Learning", "Catastrophic Forgetting", "Diffusion Models"]
 author: ["<strong>Arjun Ramesh Kaushik</strong>", "Naresh Kumar Devulapally", "Vishnu Suresh Lokhande", "Nalini Ratha", "Venu Govindaraju"]
+year: 2026
 venue: "WACV 2026"
 venueURL: "https://wacv.thecvf.com/"
 summary: "A novel framework to mitigate catastrophic forgetting through positive inter-concept interactions in text-to-image diffusion models, reducing forgetting by 4% over the prior state of the art."

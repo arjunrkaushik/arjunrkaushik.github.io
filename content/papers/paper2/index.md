@@ -3,6 +3,7 @@ title: "Forget Less by Learning from Parents through Hierarchical Relationships"
 weight: 2
 tags: ["Continual Learning", "Catastrophic Forgetting", "Diffusion Models", "Hyperbolic Geometry"]
 author: ["<strong>Arjun Ramesh Kaushik</strong>", "Naresh Kumar Devulapally", "Vishnu Suresh Lokhande", "Nalini Ratha", "Venu Govindaraju"]
+year: 2026
 venue: "AAAI 2026"
 venueURL: "https://aaai.org/conference/aaai/aaai-26/"
 summary: "Introduces hierarchical parent-child concept relationships in hyperbolic space so that new concepts inherit from previously learned ones, further reducing catastrophic forgetting in custom text-to-image diffusion models."

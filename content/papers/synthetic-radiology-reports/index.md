@@ -3,6 +3,7 @@ title: "Detecting Synthetic Radiology Reports using Style Disentanglement"
 weight: 6
 tags: ["AI-generated Text Detection", "Medical AI", "Language Models"]
 author: ["T. Ranga", "<strong>Arjun Ramesh Kaushik</strong>", "Nalini Ratha"]
+year: 2026
 venue: "NeurIPS 2026 Workshop"
 venueURL: "https://neurips.cc/"
 summary: "Proposes a method and a dataset for detecting AI-generated radiology reports."

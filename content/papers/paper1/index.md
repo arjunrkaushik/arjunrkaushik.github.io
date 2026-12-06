@@ -3,6 +3,7 @@ title: "Learning Action Hierarchies via Hybrid Geometric Diffusion"
 weight: 5
 tags: ["Video Understanding", "Action Segmentation", "Diffusion Models", "Hyperbolic Geometry"]
 author: ["<strong>Arjun Ramesh Kaushik</strong>", "Nalini Ratha", "Venu Govindaraju"]
+year: 2026
 venue: "WACV 2026"
 venueURL: "https://wacv.thecvf.com/"
 summary: "A hybrid Euclidean-hyperbolic diffusion model that learns action hierarchies for temporal action segmentation, improving performance by about 3% with 5x faster inference."
