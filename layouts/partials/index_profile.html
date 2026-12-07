@@ -16,12 +16,12 @@
             <p class="hero-pitch hero-in" style="--d:2">{{ . }}</p>
             {{- end }}
             <p class="hero-bio hero-in" style="--d:3">{{ .subtitle | markdownify }}</p>
-            <div class="hero-in" style="--d:4">{{- partial "social_icons.html" -}}</div>
             {{- with .buttons }}
             <div class="buttons hero-buttons hero-in" style="--d:5">
                 {{- range . }}
                 <a class="button" href="{{ trim .url " " | absURL }}" title="{{ .name }}"><span class="button-inner">{{ .name }}</span></a>
                 {{- end }}
+            <div class="hero-in" style="--d:6">{{- partial "social_icons.html" -}}</div>
             </div>
             {{- end }}
         </div>
