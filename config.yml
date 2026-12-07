@@ -52,6 +52,7 @@ params:
     profileMode:
           enabled: true
           title: Arjun Ramesh Kaushik
+          pitch: "Geometry-aware foundation models for multimodal and continual learning."
           subtitle: "I am a third-year Ph.D. student in Computer Science at the University at Buffalo (SUNY), jointly advised by Dr. Nalini Ratha and Dr. Venu Govindaraju. I work at the intersection of geometry and foundation models. Real-world data has structure, and I design architectures and training methods that exploit it to make multimodal and continually learning models more efficient and capable. Currently a Research Intern at Honda Research Institute; previously a Research Scientist Intern at Adobe."
           imageUrl: "Arjun_Ramesh_Kaushik_edited.png"
           imageWidth: 180

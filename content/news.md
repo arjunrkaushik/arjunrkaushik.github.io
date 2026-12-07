@@ -3,6 +3,21 @@ title: "Latest News"
 hidemeta: true
 description: "Recent updates."
 aliases: ["/books/"]
+# Shown as colored pills on the home page (first three are used).
+# tone: blue, violet or teal.
+highlights:
+  - label: "NeurIPS 2026"
+    text: "Elastic Representations via Hyperbolic Geometry accepted"
+    url: "/papers/elastic-hyperbolic/"
+    tone: blue
+  - label: "Sep 2026"
+    text: "Research Intern at Honda Research Institute"
+    url: "/experience/"
+    tone: violet
+  - label: "TMLR"
+    text: "GE-FM accepted"
+    url: "/papers/ge-fm/"
+    tone: teal
 ---
 
 ---

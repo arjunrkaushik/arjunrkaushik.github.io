@@ -139,3 +139,10 @@
     });
 </script>
 {{- end }}
+
+{{- $reveal := resources.Get "js/reveal.js" | resources.Minify | resources.Fingerprint }}
+<script src="{{ $reveal.RelPermalink }}" integrity="{{ $reveal.Data.Integrity }}"></script>
+{{- if and .IsHome site.Params.profileMode.enabled }}
+{{- $disk := resources.Get "js/hero-disk.js" | resources.Minify | resources.Fingerprint }}
+<script src="{{ $disk.RelPermalink }}" integrity="{{ $disk.Data.Integrity }}" defer></script>
+{{- end }}
