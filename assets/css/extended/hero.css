@@ -20,7 +20,7 @@
 .hero {
     position: relative;
     overflow: hidden;
-    min-height: calc(100vh - var(--footer-height));
+    min-height: 100vh;
     display: flex;
     align-items: center;
     isolation: isolate;

@@ -1,0 +1,54 @@
+/* ==========================================================================
+   Section colors that match the landing page buttons:
+   Papers = UB blue, Experience = violet, Latest News = teal.
+   Each page swaps the accent, so headings, badges, the timeline,
+   hover borders and links all follow it. The pages also share the
+   landing page's soft blue-violet background.
+   ========================================================================== */
+.sec-experience {
+    --accent: var(--violet);
+    --accent-soft: color-mix(in srgb, var(--violet) 13%, transparent);
+}
+.sec-news {
+    --accent: var(--teal);
+    --accent-soft: color-mix(in srgb, var(--teal) 13%, transparent);
+}
+
+body.sec-papers,
+body.sec-experience,
+body.sec-news,
+.dark.list.sec-papers {
+    background:
+        radial-gradient(55% 45% at 100% 0%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 70%),
+        linear-gradient(120deg, var(--hero-bg-a), var(--hero-bg-b));
+    min-height: 100vh;
+}
+:is(.sec-papers, .sec-experience, .sec-news) .nav {
+    background: color-mix(in srgb, var(--theme) 55%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+/* Gradient page titles, like the name on the landing page */
+:root { --ub-blue: #005bbb; }
+.dark { --ub-blue: #6aa9ff; }
+.sec-papers { --title-end: var(--violet); }
+.sec-experience, .sec-news { --title-end: var(--ub-blue); }
+:is(.sec-papers, .sec-experience, .sec-news) :is(.page-header h1, .post-title) {
+    background: linear-gradient(100deg, var(--primary) 0%, var(--primary) 30%, var(--accent) 70%, var(--title-end) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    width: fit-content;
+}
+
+/* Section headings get a short colored underline */
+:is(.sec-experience, .sec-news) .post-content > h2 {
+    display: inline-block;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--accent);
+}
+
+/* Cards sit slightly translucent on the tinted background */
+:is(.sec-papers, .sec-experience, .sec-news) :is(.post-entry, .post-content .tl-body, .post-content .cv-entry) {
+    background: color-mix(in srgb, var(--entry) 88%, transparent);
+}
