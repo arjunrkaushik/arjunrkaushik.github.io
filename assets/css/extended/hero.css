@@ -104,12 +104,14 @@
     color: transparent;
 }
 .hero-pitch {
+    max-width: 520px;
     font-size: 1.15rem;
     font-weight: 600;
     color: var(--accent);
     margin: 0;
 }
 .hero-bio {
+    max-width: 520px;
     font-size: 0.98rem;
     line-height: 1.65;
     color: var(--content);
@@ -122,12 +124,27 @@
     border: 1px solid color-mix(in srgb, var(--accent) 14%, transparent);
 }
 .hero .social-icons {
-    margin-left: -10px;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+.hero .social-icons a {
+    padding: 0;
+}
+.hero .social-icons a svg {
+    width: 24px;
+    height: 24px;
 }
 .hero-buttons {
     justify-content: flex-start;
     max-width: none;
-    margin-left: -8px;
+    margin: 4px 0 0;
+    gap: 10px;
+}
+.hero-buttons .button {
+    margin: 0;
 }
 .hero-buttons .button {
     background: var(--accent);
