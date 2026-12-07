@@ -108,11 +108,28 @@ h1, h2, h3, h4,
     background: var(--accent-soft);
     color: var(--accent);
 }
-.post-entry {
-    transition: border-color 0.15s ease, transform 0.15s ease;
+/* ---------- Card hover lift ---------- */
+:root { --card-shadow: 0 10px 24px -8px rgba(0, 47, 108, 0.22); }
+.dark { --card-shadow: 0 10px 26px -8px rgba(0, 0, 0, 0.65); }
+.post-entry,
+.post-content .cv-entry,
+.post-content .tl-body {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
-.post-entry:hover {
+.post-entry:hover,
+.post-content .cv-entry:hover,
+.post-content .tl-body:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-shadow);
     border-color: var(--accent);
+}
+@media (prefers-reduced-motion: reduce) {
+    .post-entry,
+    .post-content .cv-entry,
+    .post-content .tl-body { transition: none; }
+    .post-entry:hover,
+    .post-content .cv-entry:hover,
+    .post-content .tl-body:hover { transform: none; }
 }
 
 /* ---------- Section headings ---------- */
