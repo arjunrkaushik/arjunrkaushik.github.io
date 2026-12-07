@@ -6,6 +6,10 @@ author: ["<strong>Arjun Ramesh Kaushik</strong>", "Vishnu Suresh Lokhande", "Nal
 year: 2026
 venue: "Under review"
 summary: "A training-free, few-step (10-step) diffusion pipeline for dataset distillation using optimal transport."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Status

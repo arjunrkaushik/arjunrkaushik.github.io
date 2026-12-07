@@ -7,6 +7,10 @@ year: 2026
 venue: "AAAI 2026"
 venueURL: "https://aaai.org/conference/aaai/aaai-26/"
 summary: "Introduces hierarchical parent-child concept relationships in hyperbolic space so that new concepts inherit from previously learned ones, further reducing catastrophic forgetting in custom text-to-image diffusion models."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

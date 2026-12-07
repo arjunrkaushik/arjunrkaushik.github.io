@@ -7,6 +7,10 @@ year: 2026
 venue: "NeurIPS 2026 Workshop"
 venueURL: "https://neurips.cc/"
 summary: "Proposes a method and a dataset for detecting AI-generated radiology reports."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

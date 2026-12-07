@@ -6,6 +6,10 @@ author: ["T. Sharma", "<strong>Arjun Ramesh Kaushik</strong>", "Nalini Ratha"]
 year: 2025
 venue: "IEEE CAI 2025"
 summary: "A video- and text-conditioned latent diffusion model that generates background music, beating the state of the art by 27% in CLAP score."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

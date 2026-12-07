@@ -7,6 +7,10 @@ year: 2026
 venue: "NeurIPS 2026"
 venueURL: "https://neurips.cc/"
 summary: "An efficient solution to adaptive embedding sizes that improves on Matryoshka Representation Learning, achieving 8% higher accuracy with 30x less training time."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

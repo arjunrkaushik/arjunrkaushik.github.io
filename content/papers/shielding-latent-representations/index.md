@@ -6,6 +6,10 @@ author: ["<strong>Arjun Ramesh Kaushik</strong>*", "B. Yalavarthi*", "A. Ross", 
 year: 2025
 venue: "FG 2025"
 summary: "Extends an encrypted face-recognition template with Matryoshka Representation Learning to compress embeddings before encryption, cutting inference cost by 7.5x."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

@@ -6,6 +6,10 @@ author: ["<strong>Arjun Ramesh Kaushik</strong>", "H. Rangwani", "Nalini Ratha",
 year: 2026
 venue: "Under review"
 summary: "Introduces a training strategy to mitigate attention bias across reference images in multimodal Diffusion Transformers."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Status

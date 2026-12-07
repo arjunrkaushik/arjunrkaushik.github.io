@@ -6,6 +6,10 @@ author: ["<strong>Arjun Ramesh Kaushik</strong>", "C. Jutla", "Nalini Ratha"]
 year: 2025
 venue: "IEEE CAI 2025"
 summary: "A Fully Homomorphic Encryption driven framework that allows efficient and secure UAV navigation."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

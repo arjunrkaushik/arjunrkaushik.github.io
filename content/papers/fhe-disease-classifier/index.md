@@ -6,6 +6,10 @@ author: ["A. Malik", "Nalini Ratha", "B. Yalavarthi", "T. Sharma", "<strong>Arju
 year: 2024
 venue: "IEEE CAI 2024"
 summary: "A disease classifier that runs on encrypted data using Fully Homomorphic Encryption."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

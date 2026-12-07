@@ -6,6 +6,10 @@ author: ["V. Aggarwal", "<strong>Arjun Ramesh Kaushik</strong>", "C. Jutla", "Na
 year: 2024
 venue: "IEEE CAI 2024"
 summary: "Studies how to make autonomous UAV navigation private and secure."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

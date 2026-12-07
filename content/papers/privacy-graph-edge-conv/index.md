@@ -6,6 +6,10 @@ author: ["T. P. Agrawal", "B. Yalavarthi", "<strong>Arjun Ramesh Kaushik</strong
 year: 2024
 venue: "WNYISPW 2024"
 summary: "Brings privacy protection to graph edge convolutional networks."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

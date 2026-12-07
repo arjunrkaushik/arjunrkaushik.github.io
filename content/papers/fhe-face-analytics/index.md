@@ -7,6 +7,10 @@ year: 2024
 venue: "FG 2024"
 venueURL: "https://doi.org/10.1109/FG59268.2024.10581983"
 summary: "A synergistic combination module using Fully Homomorphic Encryption that reduces soft-biometric leakage to random chance while preserving identity verification performance."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

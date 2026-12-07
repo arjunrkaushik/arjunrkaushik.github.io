@@ -6,6 +6,10 @@ author: ["<strong>Arjun Ramesh Kaushik</strong>", "B. Yalavarthi", "R. Chakrabor
 year: 2026
 venue: "Under review"
 summary: "Uses hyperspherical sampling control to perform incremental generative dataset distillation without access to the source data."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Status

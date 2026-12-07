@@ -7,6 +7,10 @@ year: 2024
 venue: "ICPR 2024"
 venueURL: "https://doi.org/10.1007/978-3-031-78495-8_29"
 summary: "A framework that processes fused text embeddings through the lens of an image to tell AI-generated text from human-authored text."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

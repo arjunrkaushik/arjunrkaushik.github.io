@@ -6,6 +6,10 @@ author: ["<strong>Arjun Ramesh Kaushik</strong>*", "S. Roy*", "Nalini Ratha", "V
 year: 2026
 venue: "ICIP 2026"
 summary: "An efficient token-reduction method for long-form video that is 16x more efficient while outperforming the state of the art by 3%."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

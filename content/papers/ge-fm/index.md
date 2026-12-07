@@ -7,6 +7,10 @@ year: 2026
 venue: "TMLR 2026"
 venueURL: "https://jmlr.org/tmlr/"
 summary: "A novel energy-based and manifold-aware flow-matching model that enables one-step generation on non-Euclidean manifolds."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

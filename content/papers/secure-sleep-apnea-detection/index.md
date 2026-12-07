@@ -6,6 +6,10 @@ author: ["B. Yalavarthi", "<strong>Arjun Ramesh Kaushik</strong>", "T. Sharma", 
 year: 2024
 venue: "ICPR 2024"
 summary: "Combines Fully Homomorphic Encryption with deep learning to detect sleep apnea from ECG signals without exposing patient data."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue

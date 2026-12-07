@@ -7,6 +7,10 @@ year: 2026
 venue: "WACV 2026"
 venueURL: "https://wacv.thecvf.com/"
 summary: "A novel framework to mitigate catastrophic forgetting through positive inter-concept interactions in text-to-image diffusion models, reducing forgetting by 4% over the prior state of the art."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue
