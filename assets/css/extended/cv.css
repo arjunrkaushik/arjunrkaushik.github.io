@@ -62,3 +62,37 @@
     font-size: 14px;
     color: var(--secondary);
 }
+
+/* Side-by-side figures */
+.post-content .fig-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: center;
+    margin: 24px 0 8px;
+}
+.post-content .fig-row figure {
+    margin: 0;
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 12px;
+}
+.post-content .fig-row .fig-row-title {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1b1f2a;
+}
+.post-content .fig-row img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+.post-content .fig-row-caption {
+    font-size: 14px;
+    color: var(--secondary);
+    text-align: center;
+}
+@media (max-width: 700px) {
+    .post-content .fig-row { grid-template-columns: 1fr; }
+}

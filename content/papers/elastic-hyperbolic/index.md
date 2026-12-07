@@ -48,7 +48,17 @@ Fixed-size embeddings cannot adapt to different compute or storage budgets. Matr
 + ImageNet-1k linear probe at 8 dimensions: **73.52** vs. 66.63 for MRL. 1-NN at 8 dimensions: 63.90 vs. 62.19.
 + Text (MTEB): on MTOPIntent, a 32-dimension HERL embedding scores 94.39, above the full 4096-dimension NV-Embed-V2 (93.58). Supervised HERL reaches state-of-the-art clustering on BiorxivP2P, BiorxivS2S and TwentyNews.
 
-{{< figure src="fig-results.png" alt="ImageNet-1k linear-probe accuracy (top) and 1-NN retrieval over a 1.3M-image database (bottom) across embedding dimensions" caption="ImageNet-1k linear-probe accuracy (top) and 1-NN retrieval over a 1.3M-image database (bottom) across embedding dimensions: supervised and unsupervised HERL vs. MRL and the frozen 2048-D encoder." align="center" >}}
+<div class="fig-row">
+<figure>
+<p class="fig-row-title">Images: ImageNet-1k</p>
+<img src="fig-results.png" alt="ImageNet-1k linear-probe and 1-NN retrieval accuracy across embedding dimensions" loading="lazy">
+</figure>
+<figure>
+<p class="fig-row-title">Text: MTEB tasks</p>
+<img src="fig-text-results.png" alt="MTEB classification, clustering and retrieval scores for NV-Embed-V2, Stella-1.5B, HERL 32-D and HERL 8192-D" loading="lazy">
+</figure>
+</div>
+<p class="fig-row-caption">Left: ImageNet-1k linear-probe accuracy (top) and 1-NN retrieval over a 1.3M-image database (bottom) across embedding dimensions, for supervised and unsupervised HERL vs. MRL and the frozen 2048-D encoder. Right: MTEB classification, clustering and retrieval scores, with 32-D and 8192-D HERL embeddings vs. NV-Embed-V2 and Stella-1.5B.</p>
 
 ##### Takeaway
 
