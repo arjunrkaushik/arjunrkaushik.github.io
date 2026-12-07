@@ -153,3 +153,13 @@
 {{- partial "math.html" .}}
 {{ end }} 
 
+
+<script>
+    (function () {
+        var d = document.documentElement;
+        if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            d.classList.add('reveal-on');
+            setTimeout(function () { if (!window.__revealReady) d.classList.remove('reveal-on'); }, 2500);
+        }
+    })();
+</script>

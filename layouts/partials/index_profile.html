@@ -1,0 +1,39 @@
+{{- with site.Params.profileMode }}
+<section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+        <div class="hero-visual" aria-hidden="true">
+            <canvas class="hero-disk" id="hero-disk"></canvas>
+        </div>
+        <div class="hero-text">
+            {{- with .imageUrl }}
+            <div class="hero-photo hero-in" style="--d:0">
+                <img draggable="false" src="{{ . | absURL }}" alt="Portrait of {{ site.Title }}" width="168" height="168">
+            </div>
+            {{- end }}
+            <h1 class="hero-name hero-in" style="--d:1">{{ .title | default site.Title }}</h1>
+            {{- with .pitch }}
+            <p class="hero-pitch hero-in" style="--d:2">{{ . }}</p>
+            {{- end }}
+            <p class="hero-bio hero-in" style="--d:3">{{ .subtitle | markdownify }}</p>
+            <div class="hero-in" style="--d:4">{{- partial "social_icons.html" -}}</div>
+            {{- with .buttons }}
+            <div class="buttons hero-buttons hero-in" style="--d:5">
+                {{- range . }}
+                <a class="button" href="{{ trim .url " " | absURL }}" title="{{ .name }}"><span class="button-inner">{{ .name }}</span></a>
+                {{- end }}
+            </div>
+            {{- end }}
+            {{- with site.GetPage "/news" }}
+            {{- with .Params.highlights }}
+            <ul class="hero-pills hero-in" style="--d:6" aria-label="Latest news">
+                {{- range first 3 . }}
+                <li><a class="pill pill-{{ .tone | default "blue" }}" href="{{ .url | absURL }}"><span class="pill-label">{{ .label }}</span><span class="pill-text">{{ .text }}</span></a></li>
+                {{- end }}
+            </ul>
+            {{- end }}
+            {{- end }}
+        </div>
+    </div>
+</section>
+{{- end }}
