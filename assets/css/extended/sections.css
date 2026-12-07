@@ -52,3 +52,11 @@ body.sec-news,
 :is(.sec-papers, .sec-experience, .sec-news) :is(.post-entry, .post-content .tl-body, .post-content .cv-entry) {
     background: color-mix(in srgb, var(--entry) 88%, transparent);
 }
+
+/* List-page titles (Papers) match single-page titles (Experience, News) */
+.page-header h1 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 2px;
+}
