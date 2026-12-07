@@ -6,6 +6,10 @@ author: ["A. Malik", "Nalini Ratha", "B. Yalavarthi", "T. Sharma", "<strong>Arju
 year: 2024
 venue: "IEEE CAI 2024"
 summary: "A disease classifier that runs on encrypted data using Fully Homomorphic Encryption."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue
@@ -21,8 +25,21 @@ summary: "A disease classifier that runs on encrypted data using Fully Homomorph
 
 ---
 
-##### Overview
+##### Problem
 
-A disease classifier that runs on encrypted data using Fully Homomorphic Encryption.
+People increasingly ask chatbots for early health insights, but sending medical details to online services risks exposure to malicious services or eavesdropping.
+
+##### Method
+
++ A **question-and-answer diagnosis system** that combines **Fully Homomorphic Encryption** with deep learning, so user inputs stay encrypted.
++ Adapts neural networks and activation functions to encrypted data, and introduces a faster algorithm for summing ciphertext elements.
+
+##### Results
+
++ Works on encrypted inputs with **minimal loss in performance**.
+
+##### Takeaway
+
+Health Q&A can be made private by design.
 
 ---

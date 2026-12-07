@@ -7,6 +7,10 @@ year: 2026
 venue: "NeurIPS 2026 Workshop"
 venueURL: "https://neurips.cc/"
 summary: "Proposes a method and a dataset for detecting AI-generated radiology reports."
+cover:
+    image: "cover.svg"
+    alt: "Decorative illustration of the paper's research theme"
+    relative: true
 ---
 
 ##### Venue
@@ -21,9 +25,24 @@ summary: "Proposes a method and a dataset for detecting AI-generated radiology r
 
 ---
 
-##### Overview
+##### Problem
 
-Proposes a method and a dataset for detecting AI-generated radiology reports.
+AI-generated, fake radiology reports could be used for **insurance fraud** or falsified disability and malpractice claims, and there were no tools to tell them apart from reports written by radiologists.
+
+##### Method
+
++ A **BERT–Mamba detection model** that **disentangles a report's writing style from its clinical content**.
++ A new dataset of about **14,000 pairs** of radiologist-written and AI-generated chest X-ray reports (findings section), covering text-to-text generation (LLMs paraphrasing real reports) and image-to-text generation (medical vision-language models writing reports from radiographs).
+
+##### Results
+
++ Matthews correlation coefficient between **92% and 100%** in both text-to-text and image-to-text settings.
++ Over **99% accuracy** on text-to-text detection, even when AI outputs closely resemble the originals.
++ Also detects reports from LLMs not seen during training.
+
+##### Takeaway
+
+Separating style from content is an effective way to spot synthetic medical text, and it generalizes to new generators.
 
 ---
 

@@ -49,3 +49,16 @@
     border: 1px solid var(--border);
     border-radius: 999px;
 }
+
+/* Paper figures */
+.post-content figure.align-center img {
+    max-height: 440px;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: var(--radius);
+}
+.post-content figure figcaption p {
+    font-size: 14px;
+    color: var(--secondary);
+}

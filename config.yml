@@ -92,7 +92,7 @@ params:
         disableScrollBarStyle: true
     cover:
         hiddenInList: false
-        hiddenInSingle: true
+        hiddenInSingle: false
     label:
       text: "Arjun Ramesh Kaushik"
       icon: favicon.ico
