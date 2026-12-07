@@ -96,8 +96,6 @@ params:
         hiddenInSingle: false
     label:
       text: "Arjun Ramesh Kaushik"
-      icon: favicon.ico
-      iconHeight: 18
 
 markup:
     goldmark:
