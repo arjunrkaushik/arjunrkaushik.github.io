@@ -20,7 +20,7 @@
 .hero {
     position: relative;
     overflow: hidden;
-    min-height: calc(100vh - var(--header-height) - var(--footer-height));
+    min-height: calc(100vh - var(--footer-height));
     display: flex;
     align-items: center;
     isolation: isolate;
@@ -93,7 +93,8 @@
 }
 
 .hero-name {
-    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    font-size: clamp(2rem, 4.4vw, 2.9rem);
+    max-width: 520px;
     line-height: 1.08;
     letter-spacing: -0.02em;
     font-weight: 800;
@@ -124,6 +125,7 @@
     border: 1px solid color-mix(in srgb, var(--accent) 14%, transparent);
 }
 .hero .social-icons {
+    margin-top: 6px !important;
     margin: 0;
     padding: 0;
     display: flex;
@@ -149,7 +151,7 @@
 .hero-buttons .button {
     background: var(--accent);
     color: #fff;
-    border-radius: 999px;
+    border-radius: 14px;
     padding: 7px 10px;
     font-weight: 600;
     box-shadow: 0 6px 16px -8px var(--accent);
@@ -232,11 +234,11 @@
     .hero { align-items: flex-start; }
     .hero-inner { padding: 28px 18px 48px; }
     .hero-visual {
-        top: -70px;
-        right: -190px;
-        width: 430px;
+        top: -170px;
+        right: -90px;
+        width: 300px;
         transform: none;
-        opacity: 0.4;
+        opacity: 0.55;
     }
     .hero-photo { width: 120px; height: 120px; }
     .hero-pitch { font-size: 1.02rem; }
@@ -246,3 +248,24 @@
 @media (min-width: 821px) and (max-width: 1180px) {
     .hero-visual { right: -180px; }
 }
+
+/* Small theme toggle on the home page (no header there) */
+.home-theme-toggle {
+    position: fixed;
+    top: 16px;
+    right: 18px;
+    z-index: 10;
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: var(--primary);
+    background: color-mix(in srgb, var(--theme) 70%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    cursor: pointer;
+}
+.home-theme-toggle:hover { border-color: var(--accent); }
