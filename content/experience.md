@@ -8,7 +8,11 @@ description: "Education, research and industry experience, and awards."
 
 ## Education
 
-<div class="cv-entry">
+<div class="timeline">
+
+<div class="tl-item">
+<div class="tl-logo"><img src="/logos/ub.svg" alt="University at Buffalo logo"></div>
+<div class="tl-body">
 
 ### University at Buffalo, The State University of New York
 <p class="cv-meta"><strong>Ph.D. in Computer Science</strong><span>Aug 2024 – Present</span></p>
@@ -18,11 +22,17 @@ description: "Education, research and industry experience, and awards."
 + Research focus: continual learning, hyperbolic geometry, and multimodal understanding and generation
 
 </div>
+</div>
 
-<div class="cv-entry">
+<div class="tl-item">
+<div class="tl-logo"><img src="/logos/bits.svg" alt="BITS Pilani logo"></div>
+<div class="tl-body">
 
 ### Birla Institute of Technology and Science, Pilani (BITS Pilani)
 <p class="cv-meta"><strong>B.E. in Electronics &amp; Instrumentation</strong><span>Aug 2017 – May 2021</span></p>
+
+</div>
+</div>
 
 </div>
 
@@ -30,7 +40,11 @@ description: "Education, research and industry experience, and awards."
 
 ## Work experience
 
-<div class="cv-entry">
+<div class="timeline">
+
+<div class="tl-item">
+<div class="tl-logo"><img src="/logos/honda.svg" alt="Honda Research Institute logo"></div>
+<div class="tl-body">
 
 ### Honda Research Institute
 <p class="cv-meta"><strong>Research Intern</strong><span>Sep 2026 – Dec 2026</span></p>
@@ -38,8 +52,11 @@ description: "Education, research and industry experience, and awards."
 + Developing a multimodal foundation model to improve hand-pose representations.
 
 </div>
+</div>
 
-<div class="cv-entry">
+<div class="tl-item">
+<div class="tl-logo"><img src="/logos/adobe.svg" alt="Adobe logo"></div>
+<div class="tl-body">
 
 ### Adobe
 <p class="cv-meta"><strong>Research Scientist Intern</strong><span>Jun 2026 – Aug 2026</span></p>
@@ -47,8 +64,11 @@ description: "Education, research and industry experience, and awards."
 + Contributed to a text-to-icon / illustration generative model, with a novel pretraining strategy that mitigates spatial bias across reference images in Diffusion Transformers.
 
 </div>
+</div>
 
-<div class="cv-entry">
+<div class="tl-item">
+<div class="tl-logo"><img src="/logos/ub.svg" alt="University at Buffalo logo"></div>
+<div class="tl-body">
 
 ### University at Buffalo, The State University of New York
 <p class="cv-meta"><strong>Research Assistant</strong><span>Nov 2022 – May 2026</span></p>
@@ -76,8 +96,11 @@ description: "Education, research and industry experience, and awards."
 + Extended the template with Matryoshka Representation Learning to compress embeddings before encryption, cutting inference cost by 7.5x ([FG 2025](/papers/shielding-latent-representations/)).
 
 </div>
+</div>
 
-<div class="cv-entry">
+<div class="tl-item">
+<div class="tl-logo"><img src="/logos/magna.svg" alt="Magna International logo"></div>
+<div class="tl-body">
 
 ### Magna International
 <p class="cv-meta"><strong>Data Science Intern</strong><span>Jun 2024 – Aug 2024</span></p>
@@ -86,13 +109,19 @@ description: "Education, research and industry experience, and awards."
 + Designed, developed, and deployed a multimodal physical-task assistance system that generates textual and visual instructions from a user query plus context retrieved from a knowledge base (RAG) to help solve industrial tasks. Built with Llama 3.1, LLaVA, CLIP, Whisper, and Streamlit.
 
 </div>
+</div>
 
-<div class="cv-entry">
+<div class="tl-item">
+<div class="tl-logo"><img src="/logos/uci.svg" alt="University of California, Irvine logo"></div>
+<div class="tl-body">
 
 ### University of California, Irvine – Zhang Lab (Remote)
 <p class="cv-meta"><strong>Research Intern</strong><span>May 2021 – Jan 2022</span></p>
 
 + Developed a centralized federated VAE that aggregates with the FedAvg algorithm, reaching a silhouette coefficient of 0.855, and addressed the model's privacy risks with Differential Privacy.
+
+</div>
+</div>
 
 </div>
 
