@@ -8,8 +8,9 @@ venue: "WACV 2026"
 venueURL: "https://wacv.thecvf.com/"
 summary: "A hybrid Euclidean-hyperbolic diffusion model that learns action hierarchies for temporal action segmentation, improving performance by about 3% with 5x faster inference."
 cover:
-    image: "cover.svg"
-    alt: "Decorative illustration of the paper's research theme"
+    image: "fig-method.png"
+    alt: "Figure from the paper"
+    hiddenInSingle: true
     relative: true
 ---
 
@@ -36,10 +37,14 @@ Temporal action segmentation assigns an action label to every frame of a video. 
 + Hyperbolic space captures the tree-like hierarchy of actions.
 + Denoising runs **coarse-to-fine**: high diffusion timesteps are guided by abstract, high-level action categories, and low timesteps refine fine-grained action classes.
 
+{{< figure src="fig-method.png" alt="Stage 1 learns action anchors in hyperbolic space, and Stage 2 refines the denoising path. Right" caption="Stage 1 learns action anchors in hyperbolic space, and Stage 2 refines the denoising path. Right: the HybridTAS architecture." align="center" >}}
+
 ##### Results
 
 + State-of-the-art results on **GTEA, 50Salads and Breakfast**.
 + About **3% better** performance with **5x faster inference**.
+
+{{< figure src="fig-results.png" alt="Qualitative comparison with DiffAct" caption="Qualitative comparison with DiffAct: learned embeddings in Euclidean vs. hyperbolic space (left), and predicted segmentations against the ground truth (right)." align="center" >}}
 
 ##### Takeaway
 

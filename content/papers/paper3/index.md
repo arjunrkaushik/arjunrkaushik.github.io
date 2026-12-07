@@ -8,8 +8,9 @@ venue: "WACV 2026"
 venueURL: "https://wacv.thecvf.com/"
 summary: "A novel framework to mitigate catastrophic forgetting through positive inter-concept interactions in text-to-image diffusion models, reducing forgetting by 4% over the prior state of the art."
 cover:
-    image: "cover.svg"
-    alt: "Decorative illustration of the paper's research theme"
+    image: "fig-method.jpg"
+    alt: "Figure from the paper"
+    hiddenInSingle: true
     relative: true
 ---
 
@@ -36,10 +37,14 @@ Custom Diffusion Models suffer from **catastrophic forgetting** when they keep l
 + A **set-invariant inter-concept learning module** uses proxies to guide feature selection across concepts.
 + This inter-concept guidance helps retain old concepts and transfer knowledge to new ones.
 
+{{< figure src="fig-method.jpg" alt="FL2T" caption="FL2T: train per-concept models to get stable concept embeddings, then consolidate all concepts into one model with a proxy-guided inter-concept module." align="center" >}}
+
 ##### Results
 
 + Across **ten incremental tasks on three datasets**, FL2T improves average Image Alignment scores by **at least 2%**.
 + Reduces forgetting by about **4%** over the prior state of the art.
+
+{{< figure src="fig-results.jpg" alt="Qualitative comparison with CIDM" caption="Qualitative comparison with CIDM: FL2T keeps the concept's identity and follows the prompt more faithfully." align="center" >}}
 
 ##### Takeaway
 
