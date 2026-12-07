@@ -96,3 +96,22 @@
 @media (max-width: 700px) {
     .post-content .fig-row { grid-template-columns: 1fr; }
 }
+.post-content .fig-row-3 {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+}
+.post-content .fig-row-3 figure {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 10px;
+}
+.post-content .fig-row-3 img {
+    margin: auto 0;
+}
+.post-content .fig-row-3 .fig-row-title {
+    font-size: 13px;
+}
+@media (max-width: 700px) {
+    .post-content .fig-row-3 { grid-template-columns: 1fr; }
+}
