@@ -1,6 +1,6 @@
 /* ==========================================================================
    Site-wide accent color and typography
-   One accent ("hyperbolic orange", from the HERL poster) used everywhere,
+   One accent (University at Buffalo blue) used everywhere,
    tuned separately for light and dark mode. Fonts are self-hosted:
    Inter for text, JetBrains Mono for small labels (venues, dates, section
    labels). Both under the SIL Open Font License (see /fonts/).
@@ -38,15 +38,15 @@
 :root {
     --font-sans: "Inter Variable", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --accent: #c2410c;
-    --accent-soft: rgba(194, 65, 12, 0.10);
+    --accent: #005bbb;
+    --accent-soft: rgba(0, 91, 187, 0.10);
     /* the theme's existing accent hooks now follow the single accent */
     --darkcolor: var(--accent);
     --lightcolor: var(--accent-soft);
 }
 .dark {
-    --accent: #ff8f57;
-    --accent-soft: rgba(255, 143, 87, 0.14);
+    --accent: #6aa9ff;
+    --accent-soft: rgba(106, 169, 255, 0.14);
     --darkcolor: var(--accent);
     --lightcolor: var(--accent-soft);
 }
