@@ -66,3 +66,19 @@ body.sec-news,
 .post-content .tl-item .tl-body:hover {
     border-color: var(--accent);
 }
+
+/* Brand mark (Poincaré A) next to the name in the header */
+.logo a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.brand-mark {
+    flex: none;
+    width: 22px;
+    height: 22px;
+}
+.brand-mark .bm-ring { stroke: #2f7de1; }
+.brand-mark .bm-k { stroke: #8a5cf0; }
+.dark .brand-mark .bm-ring { stroke: #6aa9ff; }
+.dark .brand-mark .bm-k { stroke: #a98bff; }
