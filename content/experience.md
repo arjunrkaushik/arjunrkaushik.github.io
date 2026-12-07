@@ -43,7 +43,7 @@ description: "Education, research and industry experience, and awards."
 <div class="timeline">
 
 <div class="tl-item">
-<div class="tl-logo"><img src="/logos/honda.svg" alt="Honda Research Institute logo"></div>
+<div class="tl-logo"><img src="/logos/hri.svg" alt="Honda Research Institute logo"></div>
 <div class="tl-body">
 
 ### Honda Research Institute
